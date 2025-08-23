@@ -92,8 +92,15 @@ covid_19/
 
 ---
 
-### 2 How to fix it
+### 7 How to fix it
 
 1. Clone the repository:
 git clone https://github.com/ahmermehmood7/COVID-19_SQL_Project.git
 
+### Author
+
+Ahmer Mehmood
+
+GitHub: @ahmermehmood7
+
+Portfolio: https://datascienceportfol.io/ahmermehmoodzz7
