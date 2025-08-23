@@ -1,26 +1,40 @@
 # COVID-19 SQL Analysis Project
 
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-13-blue)
+![SQL](https://img.shields.io/badge/SQL-Query-green)
+
+---
+
 ## Project Overview
 This project analyzes **COVID-19 data** using **PostgreSQL**.  
 The goal is to extract key insights from a real-world dataset, ranging from basic information to advanced analysis, without using visualization tools. All analysis is performed through **SQL queries**, making it a fully database-driven project.
 
-This repository includes everything needed to run the project locally, including the dataset, table creation script, and SQL queries from basic to advanced insights.
+---
+
+## Project Purpose
+This project was created to analyze global COVID-19 trends using SQL, without relying on visualization tools. By querying real-world datasets, we can extract meaningful insights such as top affected countries, vaccination trends, and recovery rates. It’s a hands-on way to practice SQL for data analysis on a real-world dataset.
+
+---
+
+## Prerequisites
+- PostgreSQL installed (version 12 or higher recommended)  
+- pgAdmin (optional, for a graphical interface)  
+- CSV dataset (`owid-covid-data-upd.csv`) included in the `dataset/` folder
 
 ---
 
 ## Project Structure
 
 covid_19/
-├─ dataset/
-│ └─ owid-covid-data-upd.csv # Main COVID-19 dataset in CSV format
-├─ sql_queries/
-│ ├─ 01_basic_analysis.sql # Basic metrics: total rows, unique countries/continents
-│ ├─ 02_cases_analysis.sql # Worldwide cases, deaths, top 10 countries by cases/deaths
-│ ├─ 03_continent_analysis.sql # Cases, deaths, and death % by continent
-│ ├─ 04_vaccination.sql # Vaccination statistics worldwide and by continent
-│ └─ 05_advanced_insights.sql # Recovery rates, cases growth trend, vaccination vs cases trend
+├─ dataset/  
+│ └─ owid-covid-data-upd.csv # Main COVID-19 dataset in CSV format  
+├─ sql_queries/  
+│ ├─ 01_basic_analysis.sql # Basic metrics: total rows, unique countries/continents  
+│ ├─ 02_cases_analysis.sql # Worldwide cases, deaths, top 10 countries by cases/deaths  
+│ ├─ 03_continent_analysis.sql # Cases, deaths, and death % by continent  
+│ ├─ 04_vaccination.sql # Vaccination statistics worldwide and by continent  
+│ └─ 05_advanced_insights.sql # Recovery rates, cases growth trend, vaccination vs cases trend  
 └─ Table_creation.sql # Table creation and CSV import script
-
 
 ---
 
@@ -82,25 +96,9 @@ covid_19/
 
 > ⚡ All outputs are generated directly from SQL queries and can be exported as CSV for further analysis.
 
-- GitHub interprets **everything inside triple backticks** as code → shows it in a box, with copy button, no formatting (no bold, no headings).  
-- That’s why the **headings and normal text** are not showing correctly.  
-
 ---
 
-- GitHub interprets **everything inside triple backticks** as code → shows it in a box, with copy button, no formatting (no bold, no headings).  
-- That’s why the **headings and normal text** are not showing correctly.  
-
----
-
-### 7 How to fix it
-
+## Quick Start
 1. Clone the repository:
+```bash
 git clone https://github.com/ahmermehmood7/COVID-19_SQL_Project.git
-
-### Author
-
-Ahmer Mehmood
-
-GitHub: @ahmermehmood7
-
-Portfolio: https://datascienceportfol.io/ahmermehmoodzz7
