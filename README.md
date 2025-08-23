@@ -109,15 +109,22 @@ git clone https://github.com/ahmermehmood7/COVID-19_SQL_Project.git
 cd COVID-19_SQL_Project/covid_19
 
 3.Create the table and import the CSV:
-```
-psql -U <username> -d <database_name> -f Table_creation.sql
 
+psql -U <username> -d <database_name> -f Table_creation.sql
+```
 ### Author
 
 Ahmer Mehmood
 Data Analyst & SQL Enthusiast
 Portfolio: https://datascienceportfol.io/ahmermehmoodzz7
-
 GitHub: https://github.com/ahmermehmood7
+LinkedIn: https://www.linkedin.com/in/ahmermehmood7
 
-LinkedIn: https://www.linkedin.com/in/ahmer
+### Author
+
+Ahmer Mehmood  
+Data Analyst & SQL Enthusiast  
+
+Portfolio: [https://datascienceportfol.io/ahmermehmoodzz7](https://datascienceportfol.io/ahmermehmoodzz7)  
+GitHub: [https://github.com/ahmermehmood7](https://github.com/ahmermehmood7)  
+LinkedIn: [https://www.linkedin.com/in/ahmermehmood7](https://www.linkedin.com/in/ahmermehmood7)
