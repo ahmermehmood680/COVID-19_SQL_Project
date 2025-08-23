@@ -87,16 +87,13 @@ covid_19/
 
 ---
 
-### 2️⃣ How to fix it
+- GitHub interprets **everything inside triple backticks** as code → shows it in a box, with copy button, no formatting (no bold, no headings).  
+- That’s why the **headings and normal text** are not showing correctly.  
 
-You should **only put actual commands inside the code block**, not the entire instructions.  
+---
 
-Example:
-
-```markdown
-## How to Use
+### 2 How to fix it
 
 1. Clone the repository:
-```bash
 git clone https://github.com/ahmermehmood7/COVID-19_SQL_Project.git
 
