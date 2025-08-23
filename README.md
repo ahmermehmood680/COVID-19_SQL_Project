@@ -112,13 +112,7 @@ cd COVID-19_SQL_Project/covid_19
 
 psql -U <username> -d <database_name> -f Table_creation.sql
 ```
-### Author
 
-Ahmer Mehmood
-Data Analyst & SQL Enthusiast
-Portfolio: https://datascienceportfol.io/ahmermehmoodzz7
-GitHub: https://github.com/ahmermehmood7
-LinkedIn: https://www.linkedin.com/in/ahmermehmood7
 
 ### Author
 
