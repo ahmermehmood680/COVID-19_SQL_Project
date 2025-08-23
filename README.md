@@ -1,7 +1,8 @@
 # COVID-19 SQL Analysis Project
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-13-blue)
-![SQL](https://img.shields.io/badge/SQL-Query-green)
+
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-13-blue)](https://www.postgresql.org/)
+[![SQL](https://img.shields.io/badge/SQL-Query-green)](https://www.w3schools.com/sql/)
 
 ---
 
