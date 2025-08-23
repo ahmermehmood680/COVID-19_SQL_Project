@@ -124,11 +124,13 @@ GitHub Repository
 
 https://github.com/ahmermehmood7/COVID-19_SQL_Project
 
-## Author
-
-**Ahmer Mehmood**  
-- GitHub: [@ahmermehmood7](https://github.com/ahmermehmood7)  
-- Portfolio: [https://datascienceportfol.io/ahmermehmoodzz7](https://datascienceportfol.io/ahmermehmoodzz7)
 
 
+Author
+
+Ahmer Mehmood
+
+GitHub: @ahmermehmood7
+
+Portfolio: https://datascienceportfol.io/ahmermehmoodzz7
 
