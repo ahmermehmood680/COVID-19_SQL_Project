@@ -133,4 +133,7 @@ Ahmer Mehmood
 GitHub: @ahmermehmood7
 
 Portfolio: https://datascienceportfol.io/ahmermehmoodzz7
+GitHub: [@ahmermehmood7](https://github.com/ahmermehmood7)  
+Portfolio: [https://datascienceportfol.io/ahmermehmoodzz7](https://datascienceportfol.io/ahmermehmoodzz7)
+
 
