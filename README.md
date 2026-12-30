@@ -119,6 +119,6 @@ psql -U <username> -d <database_name> -f Table_creation.sql
 Ahmer Mehmood  
 Data Analyst & SQL Enthusiast  
 
-Portfolio: [https://datascienceportfol.io/ahmermehmoodzz7](https://datascienceportfol.io/ahmermehmoodzz7)  
-GitHub: [https://github.com/ahmermehmood7](https://github.com/ahmermehmood7)  
-LinkedIn: [https://www.linkedin.com/in/ahmermehmood7](https://www.linkedin.com/in/ahmermehmood7)
+Portfolio: [https://datascienceportfol.io/ahmermehmood680](https://datascienceportfol.io/ahmermehmood680)  
+GitHub: [https://github.com/ahmermehmood680](https://github.com/ahmermehmood680)  
+LinkedIn: [https://www.linkedin.com/in/ahmermehmood680](https://www.linkedin.com/in/ahmermehmood680)
